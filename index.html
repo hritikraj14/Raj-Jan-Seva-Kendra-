@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Raj Jan Seva Kendra</title>
+<style>
+  :root{
+    --paper:#FBF7F0;
+    --ink:#2B2520;
+    --saffron:#D9742B;
+    --green:#3E6B4F;
+    --line:#D8CFC2;
+    --muted:#8A7F70;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  body{
+    font-family:'Noto Sans', 'Segoe UI', sans-serif;
+    background:var(--paper);
+    color:var(--ink);
+    line-height:1.6;
+  }
+  h1,h2,h3{
+    font-family:'Georgia', 'Tiro Devanagari Hindi', serif;
+    font-weight:700;
+  }
+  header{
+    background:var(--ink);
+    color:var(--paper);
+    padding:1.2rem 1.5rem;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:1rem;
+    border-bottom:4px solid var(--saffron);
+  }
+  header .brand{display:flex; flex-direction:column;}
+  header .brand span{font-size:0.85rem; color:var(--muted); letter-spacing:0.1em;}
+  header h1{font-size:1.4rem; margin:0;}
+  nav{display:flex; gap:1.5rem; flex-wrap:wrap;}
+  nav a{color:var(--paper); text-decoration:none; font-size:0.95rem; border-bottom:2px solid transparent; transition:border-color .2s;}
+  nav a:hover, nav a:focus{border-color:var(--saffron);}
+
+  .hero{
+    padding:4rem 1.5rem 3rem;
+    max-width:900px;
+    margin:0 auto;
+    text-align:left;
+  }
+  .hero .eyebrow{
+    color:var(--saffron);
+    font-weight:600;
+    letter-spacing:0.15em;
+    text-transform:uppercase;
+    font-size:0.8rem;
+  }
+  .hero h2{
+    font-size:2.6rem;
+    margin:0.5rem 0 1rem;
+    line-height:1.2;
+  }
+  .hero p{color:var(--muted); font-size:1.1rem; max-width:600px;}
+  .hero .ticket{
+    margin-top:2rem;
+    border:1px solid var(--line);
+    border-left:6px solid var(--green);
+    background:#fff;
+    padding:1rem 1.5rem;
+    display:inline-block;
+    font-size:0.95rem;
+  }
+
+  section{
+    max-width:900px;
+    margin:0 auto;
+    padding:3rem 1.5rem;
+    border-top:1px solid var(--line);
+  }
+  section h2{font-size:1.8rem; margin-bottom:0.3rem;}
+  section .tag{color:var(--saffron); font-size:0.8rem; letter-spacing:0.15em; text-transform:uppercase; font-weight:600;}
+  section > p.intro{color:var(--muted); margin-top:0.5rem; margin-bottom:2rem; max-width:600px;}
+
+  .services{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(220px,1fr));
+    gap:1px;
+    background:var(--line);
+    border:1px solid var(--line);
+  }
+  .service{
+    background:var(--paper);
+    padding:1.2rem;
+  }
+  .service h3{font-size:1.05rem; margin-bottom:0.3rem;}
+  .service .price{color:var(--green); font-weight:700; font-size:1.1rem;}
+  .service p{font-size:0.9rem; color:var(--muted); margin-top:0.4rem;}
+
+  .contact-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:2rem;
+  }
+  .contact-grid .item h3{font-size:0.85rem; text-transform:uppercase; letter-spacing:0.1em; color:var(--muted); margin-bottom:0.3rem;}
+  .contact-grid .item p{font-size:1.05rem;}
+
+  .research-list{display:flex; flex-direction:column; gap:1.5rem;}
+  .research-item{
+    border:1px solid var(--line);
+    background:#fff;
+    padding:1.2rem 1.5rem;
+  }
+  .research-item h3{font-size:1.1rem; margin-bottom:0.3rem;}
+  .research-item .date{font-size:0.8rem; color:var(--muted); letter-spacing:0.05em;}
+  .research-item p{margin-top:0.6rem;}
+
+  footer{
+    text-align:center;
+    padding:2rem 1.5rem;
+    color:var(--muted);
+    font-size:0.85rem;
+    border-top:1px solid var(--line);
+  }
+
+  @media (max-width:600px){
+    .hero h2{font-size:1.9rem;}
+    .contact-grid{grid-template-columns:1fr;}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="brand">
+    <h1>Raj Jan Seva Kendra</h1>
+    <span>CSC · Citizen Services</span>
+  </div>
+  <nav>
+    <a href="#services">Services</a>
+    <a href="#about">About</a>
+    <a href="#research">Research</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <div class="eyebrow">Your Local Service Window</div>
+  <h2>Government services, paperwork, and everyday help — under one roof.</h2>
+  <p>Raj Jan Seva Kendra is your nearby Common Service Centre for Aadhaar, PAN, certificates, bill payments, and more. No long lines, no confusion — just walk in and get it done.</p>
+  <div class="ticket">
+    🕒 Open Mon–Sat, 9:00 AM – 7:00 PM &nbsp;|&nbsp; 📞 +91-XXXXXXXXXX
+  </div>
+</div>
+
+<section id="services">
+  <div class="tag">What We Offer</div>
+  <h2>Services</h2>
+  <p class="intro">Common services available at our centre. Prices may vary slightly based on government fee updates.</p>
+  <div class="services">
+    <div class="service">
+      <h3>Aadhaar Update / Correction</h3>
+      <div class="price">₹50 – ₹100</div>
+      <p>Name, address, mobile number updates and new enrolments.</p>
+    </div>
+    <div class="service">
+      <h3>PAN Card Application</h3>
+      <div class="price">₹110</div>
+      <p>New PAN card and corrections, NSDL/UTI process.</p>
+    </div>
+    <div class="service">
+      <h3>Income / Caste / Domicile Certificate</h3>
+      <div class="price">₹30 – ₹50</div>
+      <p>Application and tracking for state government certificates.</p>
+    </div>
+    <div class="service">
+      <h3>Bill Payments</h3>
+      <div class="price">₹5 – ₹20</div>
+      <p>Electricity, water, mobile recharge, and DTH.</p>
+    </div>
+    <div class="service">
+      <h3>Passport Application Assistance</h3>
+      <div class="price">₹100</div>
+      <p>Form filling and appointment booking support.</p>
+    </div>
+    <div class="service">
+      <h3>Printing, Scanning & Photocopy</h3>
+      <div class="price">₹2 – ₹10 / page</div>
+      <p>Documents, photos, and form printouts.</p>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="tag">Who We Are</div>
+  <h2>About Raj Jan Seva Kendra</h2>
+  <p class="intro" style="margin-bottom:0;">
+    We are a registered Common Service Centre (CSC) helping residents access government and digital services without having to travel to far-off offices. Our goal is simple — make essential paperwork quick, affordable, and stress-free for everyone in the community.
+  </p>
+</section>
+
+<section id="research" >
+  <div class="tag">Beyond the Counter</div>
+  <h2>Research & Notes</h2>
+  <p class="intro">Personal write-ups and notes — markets, technology, and everyday topics I'm exploring.</p>
+  <div class="research-list">
+    <div class="research-item">
+      <div class="date">Coming soon</div>
+      <h3>Add your first research note here</h3>
+      <p>This section is ready for your write-ups. Replace this placeholder with your own topics — stock analysis, tech notes, or anything else you're studying.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="tag">Visit or Call</div>
+  <h2>Contact</h2>
+  <div class="contact-grid">
+    <div class="item">
+      <h3>Address</h3>
+      <p>Shop No. __, Main Road,<br>Your Village/Town, District,<br>State – PIN Code</p>
+    </div>
+    <div class="item">
+      <h3>Phone</h3>
+      <p>+91-XXXXXXXXXX</p>
+    </div>
+    <div class="item">
+      <h3>Hours</h3>
+      <p>Mon – Sat: 9:00 AM – 7:00 PM<br>Sunday: Closed</p>
+    </div>
+    <div class="item">
+      <h3>Email</h3>
+      <p>your-email@example.com</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  © 2026 Raj Jan Seva Kendra. All services subject to applicable government fees.
+</footer>
+
+</body>
+</html>
